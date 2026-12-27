@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How to play UNO</title>
+<meta name="claude:search" content="An unofficial, family-friendly guide to the rules of the UNO card game, in English, Hindi, Marathi and Gujarati. Readers play a real mini game against two cartoon shape characters, Gola and Dabbu, then read setup, turns, action cards, the Wild Draw Four challenge and scoring, with a silly house-rule generator and a points calculator. Bright yellow page with a purple game table and bouncy shape characters.">
+<meta name="description" content="Learn UNO in a few minutes: setup, turns, action cards, challenges and scoring. In English, हिन्दी, मराठी and ગુજરાતી.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='9' cy='9' r='6' fill='%23e5352b'/%3E%3Crect x='17' y='17' width='12' height='12' fill='%231f6fe5'/%3E%3Cpath d='M17 3h12l-6 12z' fill='%2318a058'/%3E%3Cpath d='M9 16l2 5 5 2-5 2-2 5-2-5-5-2 5-2z' fill='%23ffc81f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Baloo+Bhai+2:wght@700;800&family=Mukta:wght@400;700&family=Mukta+Vaani:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17151c);--ink:light-dark(#1b1726,#f6f2ea);--soft:light-dark(#5a5468,#bdb6c8);--sun:light-dark(#ffcd2e,#3f2f00);--line:light-dark(#d9d4e2,#3b3645);--shout:light-dark(#d3281e,#7d1711);--btn:light-dark(#1b1726,#ffcd2e);--btnt:light-dark(#fff,#1b1726);
+--head:'Baloo 2','Baloo Bhai 2',system-ui,sans-serif;--body:Mukta,'Mukta Vaani',system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px);font-weight:800}h2{font-size:clamp(28px,4.5vw,38px);font-weight:800;margin-bottom:20px}h3{font-size:22px;font-weight:700}
+p{margin:0 0 12px;max-width:66ch}
+.w{max-width:1120px;margin:auto;padding:56px 20px}
+button{font:700 17px/1.2 var(--body);color:inherit;cursor:pointer;min-height:44px;border:0;background:none}
+:focus-visible{outline:3px solid #1f6fe5;outline-offset:3px;border-radius:6px}
+.cd{display:block;width:100%;height:auto;filter:drop-shadow(0 2px 2px rgba(20,10,40,.28))}.cd text{font-family:var(--head);font-weight:800;text-anchor:middle}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#top{background:var(--sun)}#top .w{padding-top:16px;padding-bottom:36px}
+.langs{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;margin-bottom:18px}
+.langs button{padding:8px 14px;border-radius:99px;border:2px solid transparent}.langs [aria-pressed=true]{background:var(--btn);color:var(--btnt)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:28px 48px;align-items:center}
+.hero p{font-size:19px;margin:12px 0 0}
+nav{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:14px}nav a{color:inherit;font-weight:700;padding:9px 0;text-underline-offset:4px}
+#top{position:relative;overflow:hidden}#top .w{position:relative}
+.bgs{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+.langs button{background:light-dark(#ffffff80,#ffffff14)}
+.table{background:#2d2358;color:#fff;border-radius:28px;padding:18px;box-shadow:0 8px 0 #1b1440}
+.foes{display:flex;justify-content:space-around;gap:12px}
+.foe{position:relative;display:grid;grid-template-columns:62px auto;gap:0 8px;align-items:center;line-height:1.2;font-weight:700}
+.foe .guy{grid-row:1/3}.foe.on .guy{animation:hop .5s infinite alternate}@keyframes hop{to{transform:translateY(-7px) rotate(4deg)}}
+.guy{display:block;width:100%;height:auto;overflow:visible}.eye{animation:blink 4.5s infinite;transform-box:fill-box;transform-origin:center}@keyframes blink{0%,95%,100%{transform:none}97%{transform:scaleY(.1)}}
+.foe em{position:absolute;left:50px;top:-8px;background:#fff;color:#1b1726;font:800 16px/1.2 var(--head);border-radius:14px 14px 14px 3px;padding:6px 10px;white-space:nowrap;z-index:2;animation:pop .25s}@keyframes pop{from{transform:scale(0)}}
+.backs{display:flex;height:26px}.backs i{width:17px;height:25px;border-radius:3px;background:#1b1726;border:2px solid #fff;margin-inline-end:-11px}
+.mid{display:flex;justify-content:center;align-items:center;gap:22px;margin:12px 0 6px}
+.mid>*{width:84px}#deck{padding:0;position:relative}#deck:not(:disabled):hover{transform:translateY(-4px)}#deck:disabled{opacity:.75;cursor:default}
+#dir{width:38px;transition:transform .5s}#dir.rev{transform:scaleX(-1)}
+#msg{margin:0 auto;font-size:18px;line-height:1.35;text-align:center;min-height:50px;display:grid;place-items:center;max-width:44ch}
+#hand{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:8px 0 12px;min-height:88px}
+#hand button{width:55px;padding:0;transition:transform .15s}#hand button:not(:disabled):hover{transform:translateY(-8px) rotate(-3deg)}#hand button:disabled{cursor:default}#hand:not(.me) button{opacity:.6}#hand .off{opacity:.45}#hand .no{animation:no .3s}
+@keyframes no{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+#pile.in svg{animation:in .3s}@keyframes in{from{transform:translateY(-40px) rotate(-25deg)}}
+.acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.acts button{border:2px solid #fff;border-radius:14px;padding:8px 14px}
+.acts .hot{background:#ffcd2e;border-color:#ffcd2e;color:#1b1726;font:800 21px/1.1 var(--head);animation:hop .35s infinite alternate}
+#pick{display:flex;justify-content:center;gap:10px;margin-bottom:10px}#pick button{width:50px;padding:0}[hidden]{display:none!important}
+.conf{position:fixed;top:-50px;width:26px;z-index:9;pointer-events:none;animation:fall 2.6s linear forwards}@keyframes fall{to{transform:translateY(115vh) rotate(720deg)}}
+@media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr)}.table{padding:16px}}
+</style>
+<header id="top"><svg class="bgs" id="bgs" aria-hidden="true" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1200 620"></svg><div class="w">
+  <div class="langs" role="group" aria-label="Language">
+    <button data-l="en" lang="en">English</button><button data-l="hi" lang="hi">हिन्दी</button><button data-l="mr" lang="mr">मराठी</button><button data-l="gu" lang="gu">ગુજરાતી</button>
+  </div>
+  <div class="hero">
+    <div>
+      <h1 data-t="title">How to play UNO</h1>
+      <p data-t="lead">Get rid of all your cards before anyone else does. Gola and Dabbu are ready. Are you?</p>
+      <nav><a href="#setup" data-t="nSetup">Set up</a><a href="#turn" data-t="nTurn">Your turn</a><a href="#cards" data-t="nCards">Special cards</a><a href="#score" data-t="nScore">Scoring</a></nav>
+    </div>
+    <div class="table">
+      <div class="foes" id="foes"></div>
+      <div class="mid"><button id="deck"></button><div id="dir"><svg viewBox="0 0 40 40" fill="none" stroke="#ffcd2e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M33 14A15 15 0 1 0 35 23M34 4V15H23"/></svg></div><div id="pile"></div></div>
+      <p id="msg" aria-live="polite"></p>
+      <div id="pick" hidden></div>
+      <div id="hand"></div>
+      <div class="acts" id="acts"></div>
+    </div>
+  </div>
+</div></header>
+<main>
+<style>
+#setup ol{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;align-items:start}
+#setup li{counter-increment:s;border-top:4px solid var(--ink);padding-top:10px}#setup li::before{content:counter(s);font:800 44px/1 var(--head)}#setup li{display:grid;grid-template-columns:1fr 64px;align-items:end;gap:6px}#setup li span{grid-column:1/-1}#setup .g{order:0}
+@media(max-width:900px){#setup ol{grid-template-columns:minmax(0,1fr);gap:16px}#setup li{grid-template-columns:34px minmax(0,1fr) 56px;align-items:center}#setup li span{grid-column:auto}#setup .g{order:3}}
+</style>
+<section id="setup"><div class="w">
+  <h2 data-t="nSetup">Set up</h2>
+  <p class="who" data-t="who">2 to 10 players, age 7 and up. You need one deck and a loud voice.</p>
+  <ol>
+    <li><div class="g" data-g="r sly"></div><span data-t="s1">Pick a dealer and shuffle the cards.</span></li>
+    <li><div class="g" data-g="y happy"></div><span data-t="s2">Give each player 7 cards.</span></li>
+    <li><div class="g" data-g="g happy"></div><span data-t="s3">Put the rest face down in the middle. This is the draw pile.</span></li>
+    <li><div class="g" data-g="b wow"></div><span data-t="s4">Turn over the top card to start the discard pile. If it is a special card, ignore it and turn over the next one.</span></li>
+    <li><div class="g" data-g="r happy"></div><span data-t="s5">The player to the dealer’s left starts. Play goes clockwise.</span></li>
+  </ol>
+</div></section>
+<style>
+#turn .w{padding-top:0}.match{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:24px 0 32px}
+.pair{display:flex;gap:8px;max-width:190px;margin-bottom:8px}.match b{font:700 20px/1.2 var(--head)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px 48px}.two h3{margin-bottom:8px}
+@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}.match{gap:12px}.pair{gap:4px}.match b{font-size:17px}}
+</style>
+<section id="turn"><div class="w">
+  <h2 data-t="nTurn">Your turn</h2>
+  <p data-t="t0">Play one card on the discard pile. It must match the top card in at least one way:</p>
+  <div class="match">
+    <div><div class="pair" data-c="r3 r8"></div><b data-t="mC">Same colour</b></div>
+    <div><div class="pair" data-c="b5 g5"></div><b data-t="mN">Same number</b></div>
+    <div><div class="pair" data-c="yR rR"></div><b data-t="mS">Same symbol</b></div>
+  </div>
+  <div class="two">
+    <div><h3 data-t="t1h">You have a match</h3><p data-t="t1">Play it. If it is a special card, do what it says. You may also choose to draw a card instead, even when you could play.</p></div>
+    <div><h3 data-t="t2h">You have no match</h3><p data-t="t2">Draw one card. If it can be played, you may play it straight away. If not, the turn passes on.</p></div>
+  </div>
+  <p data-t="t3">If the draw pile runs out, shuffle the discard pile and use it as the new draw pile.</p>
+</div></section>
+<style>
+#shout{background:var(--shout);color:#fff;overflow:hidden;clip-path:polygon(0 0,100% 34px,100% 100%,0 calc(100% - 34px))}#shout .w{padding-top:84px;padding-bottom:84px;display:grid;grid-template-columns:minmax(0,1.4fr) 300px;gap:32px;align-items:center}#shout p{font-size:19px}#yell{width:100%;padding:0;text-align:center}#yell b{display:inline-block;background:#fff;color:#d3281e;font:800 34px/1 var(--head);padding:12px 18px 8px;border-radius:22px 22px 22px 4px;transition:transform .2s cubic-bezier(.3,2,.5,1)}#yell .g{width:170px;margin:14px auto 0}#yell small{display:block;font-size:16px}
+@media(max-width:600px){#shout .w{grid-template-columns:minmax(0,1fr);gap:20px}}
+</style>
+<section id="shout"><div class="w">
+  <div><h2 data-t="uH">One card left? Shout “UNO!”</h2>
+  <p data-t="u1">Say it the moment you are down to a single card. If someone else calls it first, before the next player’s turn, you draw 2 cards.</p>
+  <p data-t="u2">Play your last card and you win. Then shuffle and go again!</p></div>
+  <button id="yell"><b>UNO!</b><span class="g" data-g="y wow" style="display:block"></span><small data-t="yell">Tap Tara to practise your shout</small></button>
+</div></section>
+<style>
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px}.cards article{display:grid;grid-template-columns:92px minmax(0,1fr);gap:18px;align-items:start}.cards h3{margin-bottom:6px}
+.cards .big{grid-column:1/-1}.out{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}.out div{border:2px solid var(--line);border-radius:14px;padding:14px}.out b{display:block;font:800 26px/1.15 var(--head);margin-bottom:4px}
+.silly{background:#2d2358;color:#fff;border-radius:22px;padding:18px;margin-top:18px;display:grid;grid-template-columns:86px minmax(0,1fr);gap:6px 16px;align-items:center}.silly h4{margin:0;font:700 20px/1.2 var(--head)}.silly p{font-size:19px;line-height:1.35;margin:4px 0 12px;min-height:52px}.silly button{background:#ffcd2e;color:#1b1726;border-radius:14px;padding:10px 16px}@media(max-width:600px){.silly{margin-inline-start:-86px}}.silly small{grid-column:1/-1;font-size:14px;opacity:.85}
+.cards ul{margin:0;padding-inline-start:20px;max-width:66ch}
+@media(max-width:800px){.cards{grid-template-columns:minmax(0,1fr)}.cards article{grid-template-columns:72px minmax(0,1fr);gap:14px}}@media(max-width:600px){.out{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="cards"><div class="w">
+  <h2 data-t="nCards">Special cards</h2>
+  <div class="cards">
+    <article><div data-c="gD"></div><div><h3 data-t="cD">Draw Two</h3><p data-t="cDt">The next player draws 2 cards and loses their turn.</p></div></article>
+    <article><div data-c="bS"></div><div><h3 data-t="cS">Skip</h3><p data-t="cSt">The next player loses their turn.</p></div></article>
+    <article><div data-c="rR"></div><div><h3 data-t="cR">Reverse</h3><p data-t="cRt">Play changes direction: clockwise becomes anticlockwise, and back again.</p></div></article>
+    <article><div data-c="wW"></div><div><h3 data-t="cW">Wild</h3><p data-t="cWt">Goes on any card. You choose the colour that comes next.</p></div></article>
+    <article class="big"><div data-c="wF"></div><div><h3 data-t="cF">Wild Draw Four</h3>
+      <p data-t="cF1">You choose the next colour, and the next player draws 4 cards and loses their turn. The catch: you may only play it if you have no card in the colour of the discard pile.</p>
+      <p data-t="cF2">Think they are bluffing? The next player can challenge instead of drawing. You must then show them your whole hand. Wild cards count as a match too.</p>
+      <div class="out"><div><b data-t="o1">Challenger draws 6</b><span data-t="o1t">You had no matching card. They also lose their turn.</span></div><div><b data-t="o2">You draw 4</b><span data-t="o2t">You did have a matching card. The challenger draws none.</span></div></div>
+      <p data-t="cF3">Either way, you still choose the colour.</p></div></article>
+    <article class="big"><div data-c="wH"></div><div><h3 data-t="cH">Wild Shuffle Hands</h3><p data-t="cHt">Goes on any card. Collect everyone’s cards, shuffle them, and deal them all out again, starting on your left. Some players may end up with more or fewer than before. Play continues in the same direction, and you choose the colour.</p></div></article>
+    <article class="big"><div data-c="wP"></div><div><h3 data-t="cP">Wild Customizable</h3><p data-t="cPt">Goes on any card. Before the game, write your own rule on it in pencil. Whoever plays it follows the rule and chooses the colour. Some ideas:</p>
+      <ul><li data-t="i1">The next player draws until they get a colour you name.</li><li data-t="i2">Everyone except you discards all their Wild cards.</li><li data-t="i3">If the next player cannot play, they draw 3.</li><li data-t="i4">Take another turn.</li><li data-t="i5">The next player draws or discards until they hold exactly 7 cards.</li></ul>
+      <div class="silly"><div class="g" data-g="g sly"></div><div><h4 data-t="sH">Tiku’s silly rule machine</h4><p id="silly" aria-live="polite"></p><button id="more" data-t="sB">Another silly rule</button></div><small data-t="sN">Our own ideas for fun, not from the official rules.</small></div></div></article>
+  </div>
+</div></section>
+<style>
+#score{background:var(--sun)}.sc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:14px;align-items:center;padding:12px 0;border-bottom:2px solid var(--ink)}.row b{display:block}.row label{line-height:1.35}
+input{width:100%;height:48px;font:700 20px var(--body);text-align:center;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink)}
+#total{font:800 72px/1 var(--head);display:block;margin-top:18px}
+@media(max-width:800px){.sc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="score"><div class="w">
+  <h2 data-t="nScore">Scoring</h2>
+  <div class="sc">
+    <div><p data-t="p1">Scoring is optional. The winner of each round gets points for the cards left in everyone else’s hands.</p><p data-t="p2">Add up the rounds. The first player to reach 500 points wins the match.</p></div>
+    <form id="calc">
+      <div class="row"><label for="n1"><b data-t="q1">Number cards</b><span data-t="q1t">Face value. Enter their total.</span></label><input id="n1" type="number" min="0" inputmode="numeric" placeholder="0"></div>
+      <div class="row"><label for="n2"><b data-t="q2">Skip, Reverse, Draw Two</b><span data-t="q2t">20 points each. Enter how many.</span></label><input id="n2" type="number" min="0" inputmode="numeric" placeholder="0"></div>
+      <div class="row"><label for="n3"><b data-t="q3">Any Wild card</b><span data-t="q3t">50 points each. Enter how many.</span></label><input id="n3" type="number" min="0" inputmode="numeric" placeholder="0"></div>
+      <output id="total" for="n1 n2 n3">0</output><span data-t="pts">points for the winner</span>
+    </form>
+  </div>
+</div></section>
+<style>
+.shapes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:24px}.shapes .g{width:120px}.shapes b{display:block;font:800 26px/1.2 var(--head);margin-top:6px}
+@media(max-width:800px){.shapes{grid-template-columns:repeat(2,minmax(0,1fr))}.shapes .g{width:92px}}
+footer{border-top:2px solid var(--line);color:var(--soft);font-size:15px}footer .w{padding-top:28px;padding-bottom:36px}
+</style>
+<section id="shapes"><div class="w">
+  <h2 data-t="kH">Meet the gang</h2>
+  <p data-t="k1">Every colour has its own shape on the card, so players with colour blindness can join in easily.</p>
+  <div class="shapes"><div><div class="g" data-g="r happy"></div><b data-t="nr">Gola</b><span data-t="r">Red circle</span><br><span data-t="lr">Rolls in first, thinks later.</span></div><div><div class="g" data-g="y wow"></div><b data-t="ny">Tara</b><span data-t="y">Yellow star</span><br><span data-t="ly">The loudest UNO in town.</span></div><div><div class="g" data-g="g sly"></div><b data-t="ng">Tiku</b><span data-t="g">Green triangle</span><br><span data-t="lg">Always has a point.</span></div><div><div class="g" data-g="b happy"></div><b data-t="nb">Dabbu</b><span data-t="b">Blue square</span><br><span data-t="lb">Very square about the rules.</span></div></div>
+</div></section>
+</main>
+<footer><div class="w"><p data-t="f1">Unofficial fan-made guide. It is not made, sponsored or approved by Mattel. UNO is a trademark of Mattel. Card drawings here are original and are not the real card designs.</p><p data-t="f2">Rules follow the 112-card edition. Other editions may differ.</p></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i), all=q=>[...document.querySelectorAll(q)];
+const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+
+/* ---- Languages. To add one: copy a block, translate it, add a button in .langs ---- */
+const T={
+en:{},
+hi:{title:'UNO कैसे खेलें',nSetup:'तैयारी',nTurn:'आपकी बारी',nCards:'खास पत्ते',nScore:'अंक गिनना',
+ s1:'एक डीलर चुनिए और पत्ते फेंटिए।',s2:'हर खिलाड़ी को 7 पत्ते बाँटिए।',s3:'बाकी पत्ते उल्टे करके बीच में रखिए। यह ड्रॉ पाइल है।',s4:'सबसे ऊपर का पत्ता सीधा करके डिस्कार्ड पाइल शुरू कीजिए। अगर वह खास पत्ता हो, तो उसे छोड़कर अगला पत्ता खोलिए।',s5:'डीलर के बाईं ओर वाला खिलाड़ी शुरू करता है। खेल घड़ी की दिशा में चलता है।',
+ t0:'डिस्कार्ड पाइल पर एक पत्ता चलिए। वह ऊपर वाले पत्ते से कम से कम एक बात में मिलना चाहिए:',mC:'एक जैसा रंग',mN:'एक जैसा नंबर',mS:'एक जैसा निशान',t1h:'मिलता हुआ पत्ता है',t1:'उसे चलिए। अगर वह खास पत्ता है, तो उसका काम कीजिए। चलने लायक पत्ता होने पर भी आप चाहें तो उसकी जगह पत्ता उठा सकते हैं।',t2h:'मिलता हुआ पत्ता नहीं है',t2:'एक पत्ता उठाइए। अगर वह चल सकता है, तो उसे तुरंत चल सकते हैं। नहीं तो बारी आगे बढ़ जाती है।',t3:'ड्रॉ पाइल खत्म हो जाए, तो डिस्कार्ड पाइल को फेंटकर नया ड्रॉ पाइल बनाइए।',
+ uH:'एक पत्ता बचा? ज़ोर से बोलिए “UNO!”',u1:'हाथ में एक ही पत्ता बचते ही UNO बोलिए। अगर अगले खिलाड़ी की बारी से पहले किसी और ने बोल दिया, तो आपको 2 पत्ते उठाने होंगे।',u2:'आखिरी पत्ता चलते ही आप जीत गए। फिर पत्ते फेंटिए और दोबारा खेलिए!',
+ cD:'ड्रॉ टू (+2)',cDt:'अगला खिलाड़ी 2 पत्ते उठाता है और उसकी बारी चली जाती है।',cS:'स्किप',cSt:'अगले खिलाड़ी की बारी चली जाती है।',cR:'रिवर्स',cRt:'खेल की दिशा उलट जाती है: घड़ी की दिशा से उल्टी दिशा, या उल्टी से वापस सीधी।',cW:'वाइल्ड',cWt:'किसी भी पत्ते पर चलता है। अगला रंग आप चुनते हैं।',cF:'वाइल्ड ड्रॉ फोर (+4)',cF1:'अगला रंग आप चुनते हैं। अगला खिलाड़ी 4 पत्ते उठाता है और उसकी बारी चली जाती है। शर्त यह है कि आप इसे तभी चल सकते हैं जब आपके पास डिस्कार्ड पाइल के रंग का कोई पत्ता न हो।',cF2:'लगता है सामने वाला झाँसा दे रहा है? अगला खिलाड़ी पत्ते उठाने की जगह चैलेंज कर सकता है। तब आपको उसे अपने सारे पत्ते दिखाने होंगे। वाइल्ड पत्ते भी मेल माने जाते हैं।',o1:'चैलेंज करने वाला 6 उठाए',o1t:'आपके पास मिलता पत्ता नहीं था। उसकी बारी भी चली जाती है।',o2:'आप 4 उठाएँ',o2t:'आपके पास मिलता पत्ता था। चैलेंज करने वाला कुछ नहीं उठाता।',cF3:'दोनों हालत में रंग आप ही चुनते हैं।',
+ cH:'वाइल्ड शफल हैंड्स',cHt:'किसी भी पत्ते पर चलता है। सबके पत्ते इकट्ठे करके फेंटिए और अपनी बाईं ओर से शुरू करके सारे पत्ते फिर बाँट दीजिए। किसी को पहले से ज़्यादा या कम पत्ते मिल सकते हैं। खेल उसी दिशा में चलता है और रंग आप चुनते हैं।',cP:'वाइल्ड कस्टमाइज़ेबल',cPt:'किसी भी पत्ते पर चलता है। खेल से पहले इस पर पेंसिल से अपना नियम लिखिए। इसे चलने वाला उस नियम को मानता है और रंग चुनता है। कुछ सुझाव:',i1:'अगला खिलाड़ी तब तक पत्ते उठाए जब तक आपका बताया रंग न मिले।',i2:'आपको छोड़कर सब अपने वाइल्ड पत्ते डिस्कार्ड करें।',i3:'अगला खिलाड़ी न चल सके, तो 3 पत्ते उठाए।',i4:'एक और बारी लीजिए।',i5:'अगला खिलाड़ी पत्ते उठाए या डिस्कार्ड करे, जब तक ठीक 7 पत्ते न हों।',
+ p1:'अंक गिनना ज़रूरी नहीं है। हर राउंड के विजेता को बाकी खिलाड़ियों के हाथ में बचे पत्तों के अंक मिलते हैं।',p2:'हर राउंड के अंक जोड़ते जाइए। जो सबसे पहले 500 अंक तक पहुँचे, वह मैच जीतता है।',q1:'नंबर वाले पत्ते',q1t:'जितना नंबर, उतने अंक। कुल जोड़ लिखिए।',q2:'स्किप, रिवर्स, ड्रॉ टू',q2t:'हर पत्ते के 20 अंक। कितने पत्ते हैं, लिखिए।',q3:'कोई भी वाइल्ड पत्ता',q3t:'हर पत्ते के 50 अंक। कितने पत्ते हैं, लिखिए।',pts:'अंक विजेता को',
+ f1:'यह प्रशंसकों की बनाई अनौपचारिक गाइड है। इसे Mattel ने न बनाया है, न प्रायोजित किया है, न मंज़ूरी दी है। UNO, Mattel का ट्रेडमार्क है। यहाँ बने पत्तों के चित्र मौलिक हैं, असली पत्तों के डिज़ाइन नहीं।',f2:'नियम 112 पत्तों वाले संस्करण के हैं। दूसरे संस्करणों में फर्क हो सकता है।',},
+mr:{title:'UNO कसे खेळायचे',nSetup:'तयारी',nTurn:'तुमची पाळी',nCards:'खास पत्ते',nScore:'गुण मोजणे',
+ s1:'एक डीलर निवडा आणि पत्ते पिसा.',s2:'प्रत्येक खेळाडूला 7 पत्ते वाटा.',s3:'उरलेले पत्ते उलटे करून मध्ये ठेवा. हा ड्रॉ पाइल.',s4:'सर्वांत वरचा पत्ता सरळ करून डिस्कार्ड पाइल सुरू करा. तो खास पत्ता असेल, तर तो सोडून पुढचा पत्ता उघडा.',s5:'डीलरच्या डावीकडचा खेळाडू सुरुवात करतो. खेळ घड्याळाच्या दिशेने चालतो.',
+ t0:'डिस्कार्ड पाइलवर एक पत्ता टाका. तो वरच्या पत्त्याशी किमान एका बाबतीत जुळला पाहिजे:',mC:'सारखा रंग',mN:'सारखा अंक',mS:'सारखे चिन्ह',t1h:'जुळणारा पत्ता आहे',t1:'तो टाका. खास पत्ता असेल, तर त्याप्रमाणे करा. टाकता येणारा पत्ता असला तरी हवे असल्यास त्याऐवजी पत्ता उचलू शकता.',t2h:'जुळणारा पत्ता नाही',t2:'एक पत्ता उचला. तो टाकता येत असेल, तर लगेच टाकू शकता. नाहीतर पाळी पुढे जाते.',t3:'ड्रॉ पाइल संपला, तर डिस्कार्ड पाइल पिसून नवा ड्रॉ पाइल करा.',
+ uH:'एकच पत्ता उरला? जोरात म्हणा “UNO!”',u1:'हातात एकच पत्ता उरताच UNO म्हणा. पुढच्या खेळाडूच्या पाळीआधी दुसऱ्या कोणी ते म्हटले, तर तुम्हाला 2 पत्ते उचलावे लागतात.',u2:'शेवटचा पत्ता टाकला की तुम्ही जिंकलात. मग पत्ते पिसा आणि पुन्हा खेळा!',
+ cD:'ड्रॉ टू (+2)',cDt:'पुढचा खेळाडू 2 पत्ते उचलतो आणि त्याची पाळी जाते.',cS:'स्किप',cSt:'पुढच्या खेळाडूची पाळी जाते.',cR:'रिव्हर्स',cRt:'खेळाची दिशा उलटते: घड्याळाच्या दिशेवरून उलट दिशेने, किंवा उलटवरून पुन्हा सरळ.',cW:'वाइल्ड',cWt:'कोणत्याही पत्त्यावर चालतो. पुढचा रंग तुम्ही निवडता.',cF:'वाइल्ड ड्रॉ फोर (+4)',cF1:'पुढचा रंग तुम्ही निवडता. पुढचा खेळाडू 4 पत्ते उचलतो आणि त्याची पाळी जाते. अट अशी की तुमच्याकडे डिस्कार्ड पाइलच्या रंगाचा एकही पत्ता नसेल तरच हा टाकता येतो.',cF2:'समोरचा फसवतोय असे वाटते? पुढचा खेळाडू पत्ते उचलण्याऐवजी चॅलेंज करू शकतो. मग तुम्हाला त्याला तुमचे सगळे पत्ते दाखवावे लागतात. वाइल्ड पत्तेही जुळणारे मानले जातात.',o1:'चॅलेंज करणारा 6 उचलतो',o1t:'तुमच्याकडे जुळणारा पत्ता नव्हता. त्याची पाळीही जाते.',o2:'तुम्ही 4 उचलता',o2t:'तुमच्याकडे जुळणारा पत्ता होता. चॅलेंज करणारा काहीच उचलत नाही.',cF3:'दोन्ही वेळा रंग तुम्हीच निवडता.',
+ cH:'वाइल्ड शफल हँड्स',cHt:'कोणत्याही पत्त्यावर चालतो. सगळ्यांचे पत्ते गोळा करून पिसा आणि तुमच्या डावीकडून सुरुवात करून सगळे पत्ते पुन्हा वाटा. काहींना आधीपेक्षा जास्त किंवा कमी पत्ते मिळू शकतात. खेळ त्याच दिशेने चालतो आणि रंग तुम्ही निवडता.',cP:'वाइल्ड कस्टमायझेबल',cPt:'कोणत्याही पत्त्यावर चालतो. खेळाआधी त्यावर पेन्सिलने तुमचा नियम लिहा. हा पत्ता टाकणारा तो नियम पाळतो आणि रंग निवडतो. काही कल्पना:',i1:'तुम्ही सांगितलेला रंग मिळेपर्यंत पुढचा खेळाडू पत्ते उचलतो.',i2:'तुम्ही सोडून सगळे आपले वाइल्ड पत्ते डिस्कार्ड करतात.',i3:'पुढच्या खेळाडूला पत्ता टाकता आला नाही, तर तो 3 पत्ते उचलतो.',i4:'आणखी एक पाळी घ्या.',i5:'बरोबर 7 पत्ते होईपर्यंत पुढचा खेळाडू पत्ते उचलतो किंवा डिस्कार्ड करतो.',
+ p1:'गुण मोजणे ऐच्छिक आहे. प्रत्येक फेरीच्या विजेत्याला इतरांच्या हातात उरलेल्या पत्त्यांचे गुण मिळतात.',p2:'प्रत्येक फेरीचे गुण जोडत जा. जो सर्वांत आधी 500 गुणांपर्यंत पोहोचतो, तो सामना जिंकतो.',q1:'अंकांचे पत्ते',q1t:'जितका अंक, तितके गुण. एकूण बेरीज लिहा.',q2:'स्किप, रिव्हर्स, ड्रॉ टू',q2t:'प्रत्येकी 20 गुण. किती पत्ते आहेत ते लिहा.',q3:'कोणताही वाइल्ड पत्ता',q3t:'प्रत्येकी 50 गुण. किती पत्ते आहेत ते लिहा.',pts:'गुण विजेत्याला',
+ f1:'ही चाहत्यांनी बनवलेली अनधिकृत मार्गदर्शिका आहे. Mattel ने ती बनवलेली, प्रायोजित केलेली किंवा मंजूर केलेली नाही. UNO हा Mattel चा ट्रेडमार्क आहे. इथली पत्त्यांची चित्रे मूळ आहेत, खऱ्या पत्त्यांची डिझाइन नाहीत.',f2:'नियम 112 पत्त्यांच्या आवृत्तीचे आहेत. इतर आवृत्त्यांत फरक असू शकतो.',},
+gu:{title:'UNO કેવી રીતે રમવું',nSetup:'તૈયારી',nTurn:'તમારો વારો',nCards:'ખાસ પત્તાં',nScore:'પોઇન્ટ ગણવા',
+ s1:'એક ડીલર પસંદ કરો અને પત્તાં ચીપો.',s2:'દરેક ખેલાડીને 7 પત્તાં આપો.',s3:'બાકીનાં પત્તાં ઊંધાં કરીને વચ્ચે મૂકો. આ ડ્રો પાઇલ છે.',s4:'સૌથી ઉપરનું પત્તું સીધું કરીને ડિસ્કાર્ડ પાઇલ શરૂ કરો. તે ખાસ પત્તું હોય, તો તેને છોડીને પછીનું પત્તું ખોલો.',s5:'ડીલરની ડાબી બાજુનો ખેલાડી શરૂ કરે છે. રમત ઘડિયાળની દિશામાં ચાલે છે.',
+ t0:'ડિસ્કાર્ડ પાઇલ પર એક પત્તું નાખો. તે ઉપરના પત્તા સાથે ઓછામાં ઓછી એક રીતે મળવું જોઈએ:',mC:'સરખો રંગ',mN:'સરખો નંબર',mS:'સરખું નિશાન',t1h:'મળતું પત્તું છે',t1:'તે નાખો. ખાસ પત્તું હોય, તો તે પ્રમાણે કરો. નાખી શકાય એવું પત્તું હોય તો પણ તમે ઇચ્છો તો તેના બદલે પત્તું ઉઠાવી શકો.',t2h:'મળતું પત્તું નથી',t2:'એક પત્તું ઉઠાવો. તે નાખી શકાય એવું હોય, તો તરત નાખી શકો. નહીં તો વારો આગળ જાય છે.',t3:'ડ્રો પાઇલ પૂરી થઈ જાય, તો ડિસ્કાર્ડ પાઇલ ચીપીને નવી ડ્રો પાઇલ બનાવો.',
+ uH:'એક જ પત્તું બાકી? જોરથી બોલો “UNO!”',u1:'હાથમાં એક જ પત્તું રહે કે તરત UNO બોલો. પછીના ખેલાડીના વારા પહેલાં બીજું કોઈ બોલી જાય, તો તમારે 2 પત્તાં ઉઠાવવાં પડે.',u2:'છેલ્લું પત્તું નાખો એટલે તમે જીત્યા. પછી પત્તાં ચીપો અને ફરી રમો!',
+ cD:'ડ્રો ટુ (+2)',cDt:'પછીનો ખેલાડી 2 પત્તાં ઉઠાવે છે અને તેનો વારો જાય છે.',cS:'સ્કિપ',cSt:'પછીના ખેલાડીનો વારો જાય છે.',cR:'રિવર્સ',cRt:'રમતની દિશા બદલાય છે: ઘડિયાળની દિશામાંથી ઊલટી દિશામાં, અથવા ઊલટીમાંથી પાછી સીધી.',cW:'વાઇલ્ડ',cWt:'કોઈ પણ પત્તા પર ચાલે છે. પછીનો રંગ તમે પસંદ કરો છો.',cF:'વાઇલ્ડ ડ્રો ફોર (+4)',cF1:'પછીનો રંગ તમે પસંદ કરો છો. પછીનો ખેલાડી 4 પત્તાં ઉઠાવે છે અને તેનો વારો જાય છે. શરત એ કે તમારી પાસે ડિસ્કાર્ડ પાઇલના રંગનું એક પણ પત્તું ન હોય તો જ આ નાખી શકાય.',cF2:'લાગે છે કે સામેવાળો છેતરે છે? પછીનો ખેલાડી પત્તાં ઉઠાવવાને બદલે ચેલેન્જ કરી શકે છે. ત્યારે તમારે તેને તમારાં બધાં પત્તાં બતાવવાં પડે. વાઇલ્ડ પત્તાં પણ મળતાં ગણાય છે.',o1:'ચેલેન્જ કરનાર 6 ઉઠાવે',o1t:'તમારી પાસે મળતું પત્તું નહોતું. તેનો વારો પણ જાય છે.',o2:'તમે 4 ઉઠાવો',o2t:'તમારી પાસે મળતું પત્તું હતું. ચેલેન્જ કરનાર કંઈ ઉઠાવતો નથી.',cF3:'બંને વખતે રંગ તમે જ પસંદ કરો છો.',
+ cH:'વાઇલ્ડ શફલ હેન્ડ્સ',cHt:'કોઈ પણ પત્તા પર ચાલે છે. બધાનાં પત્તાં ભેગાં કરીને ચીપો અને તમારી ડાબી બાજુથી શરૂ કરીને બધાં પત્તાં ફરી વહેંચો. કોઈને પહેલાં કરતાં વધારે કે ઓછાં પત્તાં મળી શકે. રમત એ જ દિશામાં ચાલે છે અને રંગ તમે પસંદ કરો છો.',cP:'વાઇલ્ડ કસ્ટમાઇઝેબલ',cPt:'કોઈ પણ પત્તા પર ચાલે છે. રમત પહેલાં તેના પર પેન્સિલથી તમારો નિયમ લખો. તે નાખનાર એ નિયમ પાળે છે અને રંગ પસંદ કરે છે. થોડા વિચારો:',i1:'તમે કહેલો રંગ મળે ત્યાં સુધી પછીનો ખેલાડી પત્તાં ઉઠાવે.',i2:'તમારા સિવાય બધા પોતાનાં વાઇલ્ડ પત્તાં ડિસ્કાર્ડ કરે.',i3:'પછીનો ખેલાડી પત્તું ન નાખી શકે, તો 3 પત્તાં ઉઠાવે.',i4:'વધુ એક વારો લો.',i5:'બરાબર 7 પત્તાં થાય ત્યાં સુધી પછીનો ખેલાડી પત્તાં ઉઠાવે કે ડિસ્કાર્ડ કરે.',
+ p1:'પોઇન્ટ ગણવા મરજિયાત છે. દરેક રાઉન્ડના વિજેતાને બાકીના ખેલાડીઓના હાથમાં બચેલાં પત્તાંના પોઇન્ટ મળે છે.',p2:'દરેક રાઉન્ડના પોઇન્ટ ઉમેરતા જાઓ. જે સૌથી પહેલાં 500 પોઇન્ટ સુધી પહોંચે, તે મેચ જીતે છે.',q1:'નંબરવાળાં પત્તાં',q1t:'જેટલો નંબર, તેટલા પોઇન્ટ. કુલ સરવાળો લખો.',q2:'સ્કિપ, રિવર્સ, ડ્રો ટુ',q2t:'દરેકના 20 પોઇન્ટ. કેટલાં પત્તાં છે તે લખો.',q3:'કોઈ પણ વાઇલ્ડ પત્તું',q3t:'દરેકના 50 પોઇન્ટ. કેટલાં પત્તાં છે તે લખો.',pts:'પોઇન્ટ વિજેતાને',
+ f1:'આ ચાહકોએ બનાવેલી બિનસત્તાવાર માર્ગદર્શિકા છે. Mattel એ તેને બનાવી, પ્રાયોજિત કરી કે મંજૂર કરી નથી. UNO એ Mattel નો ટ્રેડમાર્ક છે. અહીંનાં પત્તાંનાં ચિત્રો મૌલિક છે, અસલી પત્તાંની ડિઝાઇન નથી.',f2:'નિયમો 112 પત્તાંવાળી આવૃત્તિના છે. બીજી આવૃત્તિઓમાં ફરક હોઈ શકે.',}
+};
+
+/* Game talk, characters and silly rules. {p} is a character's name. */
+const X={
+en:{cr:'red',cy:'yellow',cg:'green',cb:'blue',you:'You',
+ start:'You go first! Tap a card that matches the top card.',yt:'Your turn!',okC:'Same colour!',okN:'Same number!',okS:'Same symbol!',okW:'Wild!',pickc:'Which colour comes next?',now:'Next colour:',
+ bad:'No match! Find the same colour, number or symbol, or draw a card.',S:'{p} misses a turn.',Sy:'You miss a turn!',R:'Everything flips direction!',D:'{p} draws 2 and misses a turn.',Dy:'You draw 2 and miss a turn. Ouch!',
+ F:'{p} draws 4 and misses a turn.',Fy:'You draw 4 and miss a turn. Ouch!',ask:'{p} played +4! Take the cards, or call the bluff?',F6:'{p} challenged you and lost. That’s 6 cards!',F6y:'{p} was honest! You draw 6 and miss a turn.',Fg:'Ha! {p} was bluffing and draws 4.',Fgy:'{p} caught your bluff! You draw 4.',bluff:'Cheeky! That +4 is a bluff…',H:'Shuffle! All hands are mixed and dealt again.',
+ think:'{p} is thinking…',played:'{p} played a card.',bd:'{p} draws a card.',no:'You drew a card. No match, so the turn passes.',fit:'You drew one that fits! Play it or keep it.',last:'One card left! Shout UNO, quick!',said:'UNO! Everyone heard that.',forgot:'{p} caught you! No UNO, so draw 2.',caught:'Got them! {p} forgot UNO and draws 2.',win:'You win! Take a bow.',lose:'{p} wins this one. Rematch?',
+ bUno:'UNO!',bCatch:'Catch {p}!',bKeep:'Keep it',bTake:'Take 4',bChal:'You’re bluffing!',bDeal:'New game',son:'Sound: on',soff:'Sound: off',bDraw:'Draw a card',cards:'cards',
+ vHit:'Oof!',vEvil:'Hehe!',vWin:'Yippee!',vShh:'Um… nothing to see here',vCaught:'Oh no!'},
+hi:{cr:'लाल',cy:'पीला',cg:'हरा',cb:'नीला',lead:'सबसे पहले अपने सारे पत्ते खत्म कीजिए। गोला और डब्बू तैयार हैं। आप?',who:'2 से 10 खिलाड़ी, उम्र 7 साल और ऊपर। बस एक गड्डी चाहिए, और ज़ोरदार आवाज़।',yell:'तारा को दबाकर चिल्लाने का अभ्यास कीजिए',sH:'टिकू की अजब नियम मशीन',sB:'एक और अजब नियम',sN:'ये मज़े के लिए हमारे अपने सुझाव हैं, आधिकारिक नियम नहीं।',
+ kH:'मिलिए टोली से',k1:'पत्ते पर हर रंग का अपना आकार है, ताकि रंग पहचानने में दिक्कत वाले खिलाड़ी भी आसानी से खेल सकें।',nr:'गोला',ny:'तारा',ng:'टिकू',nb:'डब्बू',r:'लाल गोला',y:'पीला सितारा',g:'हरा तिकोना',b:'नीला चौकोर',lr:'पहले लुढ़कता है, बाद में सोचता है।',ly:'पूरे मोहल्ले में सबसे ज़ोर से UNO बोलती है।',lg:'दिमाग भी नुकीला, चालें भी।',lb:'नियमों का एकदम पक्का।',
+ start:'पहली बारी आपकी! ऊपर वाले पत्ते से मिलता पत्ता दबाइए।',yt:'आपकी बारी!',okC:'रंग मिल गया!',okN:'नंबर मिल गया!',okS:'निशान मिल गया!',okW:'वाइल्ड!',pickc:'अगला रंग कौन सा?',now:'अगला रंग:',bad:'नहीं मिलता! एक जैसा रंग, नंबर या निशान ढूँढिए, या पत्ता उठाइए।',S:'{p} की बारी गई।',Sy:'आपकी बारी गई!',R:'खेल की दिशा उलट गई!',D:'{p} 2 पत्ते उठाए, बारी भी गई।',Dy:'आप 2 पत्ते उठाइए, बारी भी गई। उफ़!',F:'{p} 4 पत्ते उठाए, बारी भी गई।',Fy:'आप 4 पत्ते उठाइए, बारी भी गई। उफ़!',ask:'{p} ने +4 चला! पत्ते उठाएँगे, या चैलेंज करेंगे?',F6:'{p} ने चैलेंज किया और हार गया। पूरे 6 पत्ते!',F6y:'{p} सच बोल रहा था! आप 6 पत्ते उठाइए, बारी भी गई।',Fg:'पकड़ा गया! {p} झाँसा दे रहा था, 4 पत्ते उठाए।',Fgy:'{p} ने आपका झाँसा पकड़ लिया! 4 पत्ते उठाइए।',bluff:'शरारत! यह +4 तो झाँसा है…',H:'शफल! सबके पत्ते मिलाकर फिर से बँटे।',think:'{p} सोच रहा है…',played:'{p} ने पत्ता चला।',bd:'{p} ने पत्ता उठाया।',no:'पत्ता उठाया, पर मिला नहीं। बारी आगे बढ़ी।',fit:'उठाया हुआ पत्ता चल सकता है! चलिए या रख लीजिए।',last:'एक पत्ता बचा! जल्दी UNO बोलिए!',said:'UNO! सबने सुन लिया।',forgot:'{p} ने पकड़ लिया! UNO नहीं बोला, 2 पत्ते उठाइए।',caught:'पकड़ लिया! {p} UNO भूल गया, 2 पत्ते उठाए।',win:'आप जीत गए! तालियाँ!',lose:'इस बार {p} जीता। फिर से खेलें?',bCatch:'{p} को पकड़ो!',bKeep:'रख लूँ',bTake:'4 उठाऊँ',bChal:'झाँसा है!',bDeal:'नया खेल',son:'आवाज़: चालू',soff:'आवाज़: बंद',bDraw:'पत्ता उठाइए',cards:'पत्ते',vHit:'उफ़!',vEvil:'ही ही!',vWin:'याहू!',vShh:'अं… कुछ नहीं हुआ',vCaught:'अरे नहीं!'},
+mr:{cr:'लाल',cy:'पिवळा',cg:'हिरवा',cb:'निळा',lead:'सर्वांत आधी तुमचे सगळे पत्ते संपवा. गोला आणि डब्बू तयार आहेत. तुम्ही?',who:'2 ते 10 खेळाडू, वय 7 वर्षे आणि पुढे. फक्त पत्त्यांचा एक संच हवा, आणि खणखणीत आवाज.',yell:'ताराला दाबून ओरडायचा सराव करा',sH:'टिकूचे भन्नाट नियम यंत्र',sB:'आणखी एक भन्नाट नियम',sN:'या मजेसाठी आमच्या स्वतःच्या कल्पना आहेत, अधिकृत नियम नाहीत.',
+ kH:'भेटा आमच्या टोळीला',k1:'पत्त्यावर प्रत्येक रंगाचा वेगळा आकार असतो, त्यामुळे रंग ओळखण्यात अडचण असलेले खेळाडूही सहज खेळू शकतात.',nr:'गोला',ny:'तारा',ng:'टिकू',nb:'डब्बू',r:'लाल वर्तुळ',y:'पिवळा तारा',g:'हिरवा त्रिकोण',b:'निळा चौकोन',lr:'आधी घरंगळतो, मग विचार करतो.',ly:'गल्लीत सर्वांत मोठ्याने UNO ओरडते.',lg:'डोकेही टोकदार, चालीही.',lb:'नियमांचा अगदी पक्का.',
+ start:'पहिली पाळी तुमची! वरच्या पत्त्याशी जुळणारा पत्ता दाबा.',yt:'तुमची पाळी!',okC:'रंग जुळला!',okN:'अंक जुळला!',okS:'चिन्ह जुळले!',okW:'वाइल्ड!',pickc:'पुढचा रंग कोणता?',now:'पुढचा रंग:',bad:'जुळत नाही! सारखा रंग, अंक किंवा चिन्ह शोधा, किंवा पत्ता उचला.',S:'{p} ची पाळी गेली.',Sy:'तुमची पाळी गेली!',R:'खेळाची दिशा उलटली!',D:'{p} 2 पत्ते उचलतो, पाळीही गेली.',Dy:'तुम्ही 2 पत्ते उचला, पाळीही गेली. अरेरे!',F:'{p} 4 पत्ते उचलतो, पाळीही गेली.',Fy:'तुम्ही 4 पत्ते उचला, पाळीही गेली. अरेरे!',ask:'{p} ने +4 टाकला! पत्ते उचलणार, की चॅलेंज करणार?',F6:'{p} ने चॅलेंज केले आणि हरला. तब्बल 6 पत्ते!',F6y:'{p} खरे बोलत होता! तुम्ही 6 पत्ते उचला, पाळीही गेली.',Fg:'पकडला! {p} फसवत होता, 4 पत्ते उचलतो.',Fgy:'{p} ने तुमची फसवणूक पकडली! 4 पत्ते उचला.',bluff:'खोडकर! हा +4 तर फसवा आहे…',H:'शफल! सगळ्यांचे पत्ते मिसळून पुन्हा वाटले.',think:'{p} विचार करतोय…',played:'{p} ने पत्ता टाकला.',bd:'{p} ने पत्ता उचलला.',no:'पत्ता उचलला, पण जुळला नाही. पाळी पुढे गेली.',fit:'उचललेला पत्ता टाकता येतो! टाका किंवा ठेवा.',last:'एकच पत्ता उरला! पटकन UNO म्हणा!',said:'UNO! सगळ्यांनी ऐकले.',forgot:'{p} ने पकडले! UNO म्हटले नाही, 2 पत्ते उचला.',caught:'पकडला! {p} UNO विसरला, 2 पत्ते उचलतो.',win:'तुम्ही जिंकलात! टाळ्या!',lose:'या वेळी {p} जिंकला. पुन्हा खेळायचे?',bCatch:'{p} ला पकडा!',bKeep:'ठेवतो',bTake:'4 उचला',bChal:'फसवतोयस!',bDeal:'नवा खेळ',son:'आवाज: चालू',soff:'आवाज: बंद',bDraw:'पत्ता उचला',cards:'पत्ते',vHit:'आई गं!',vEvil:'ही ही!',vWin:'याहू!',vShh:'अं… काही नाही झाले',vCaught:'अरे देवा!'},
+gu:{cr:'લાલ',cy:'પીળું',cg:'લીલું',cb:'વાદળી',lead:'સૌથી પહેલાં તમારાં બધાં પત્તાં પૂરાં કરો. ગોલા અને ડબ્બુ તૈયાર છે. તમે?',who:'2 થી 10 ખેલાડી, ઉંમર 7 વર્ષ અને વધુ. બસ પત્તાંની એક થોકડી જોઈએ, અને જોરદાર અવાજ.',yell:'તારાને દબાવીને બૂમ પાડવાની પ્રેક્ટિસ કરો',sH:'ટીકુનું ગજબ નિયમ મશીન',sB:'બીજો ગજબ નિયમ',sN:'આ મજા માટે અમારા પોતાના વિચારો છે, સત્તાવાર નિયમો નથી.',
+ kH:'મળો અમારી ટોળીને',k1:'પત્તા પર દરેક રંગનો પોતાનો આકાર હોય છે, જેથી રંગ ઓળખવામાં તકલીફ હોય તેવા ખેલાડીઓ પણ સહેલાઈથી રમી શકે.',nr:'ગોલા',ny:'તારા',ng:'ટીકુ',nb:'ડબ્બુ',r:'લાલ વર્તુળ',y:'પીળો તારો',g:'લીલો ત્રિકોણ',b:'વાદળી ચોરસ',lr:'પહેલાં ગબડે છે, પછી વિચારે છે.',ly:'આખી શેરીમાં સૌથી જોરથી UNO બોલે છે.',lg:'મગજ પણ અણીદાર, ચાલ પણ.',lb:'નિયમોનો એકદમ પાક્કો.',
+ start:'પહેલો વારો તમારો! ઉપરના પત્તા સાથે મળતું પત્તું દબાવો.',yt:'તમારો વારો!',okC:'રંગ મળી ગયો!',okN:'નંબર મળી ગયો!',okS:'નિશાન મળી ગયું!',okW:'વાઇલ્ડ!',pickc:'પછીનો રંગ કયો?',now:'પછીનો રંગ:',bad:'મળતું નથી! સરખો રંગ, નંબર કે નિશાન શોધો, અથવા પત્તું ઉઠાવો.',S:'{p} નો વારો ગયો.',Sy:'તમારો વારો ગયો!',R:'રમતની દિશા બદલાઈ ગઈ!',D:'{p} 2 પત્તાં ઉઠાવે છે, વારો પણ ગયો.',Dy:'તમે 2 પત્તાં ઉઠાવો, વારો પણ ગયો. અરેરે!',F:'{p} 4 પત્તાં ઉઠાવે છે, વારો પણ ગયો.',Fy:'તમે 4 પત્તાં ઉઠાવો, વારો પણ ગયો. અરેરે!',ask:'{p} એ +4 નાખ્યું! પત્તાં ઉઠાવશો, કે ચેલેન્જ કરશો?',F6:'{p} એ ચેલેન્જ કરી અને હાર્યો. પૂરાં 6 પત્તાં!',F6y:'{p} સાચું બોલતો હતો! તમે 6 પત્તાં ઉઠાવો, વારો પણ ગયો.',Fg:'પકડાયો! {p} છેતરતો હતો, 4 પત્તાં ઉઠાવે છે.',Fgy:'{p} એ તમારી ચાલાકી પકડી! 4 પત્તાં ઉઠાવો.',bluff:'તોફાની! આ +4 તો ચાલાકી છે…',H:'શફલ! બધાનાં પત્તાં ભેળવીને ફરી વહેંચ્યાં.',think:'{p} વિચારે છે…',played:'{p} એ પત્તું નાખ્યું.',bd:'{p} એ પત્તું ઉઠાવ્યું.',no:'પત્તું ઉઠાવ્યું, પણ મળ્યું નહીં. વારો આગળ ગયો.',fit:'ઉઠાવેલું પત્તું ચાલે એવું છે! નાખો અથવા રાખો.',last:'એક જ પત્તું બાકી! જલદી UNO બોલો!',said:'UNO! બધાએ સાંભળ્યું.',forgot:'{p} એ પકડી લીધા! UNO ન બોલ્યા, 2 પત્તાં ઉઠાવો.',caught:'પકડી લીધો! {p} UNO ભૂલ્યો, 2 પત્તાં ઉઠાવે છે.',win:'તમે જીત્યા! તાળીઓ!',lose:'આ વખતે {p} જીત્યો. ફરી રમીએ?',bCatch:'{p} ને પકડો!',bKeep:'રાખો',bTake:'4 ઉઠાવો',bChal:'તું છેતરે છે!',bDeal:'નવી રમત',son:'અવાજ: ચાલુ',soff:'અવાજ: બંધ',bDraw:'પત્તું ઉઠાવો',cards:'પત્તાં',vHit:'ઓય મા!',vEvil:'હી હી!',vWin:'યાહૂ!',vShh:'અં… કંઈ નથી થયું',vCaught:'અરે ના!'}};
+for(const l in X)Object.assign(T[l],X[l]);
+const SILLY={
+en:['Talk like a robot until your next turn.','The next player sings a line of a song or draws 2.','Everyone swaps seats. The cards stay on the table!','Everyone passes one card to the left.','Play your next turn with your other hand.','Make the next player laugh. If they do, they draw 1.','Touch your nose! The last one to do it draws 2.','Nobody may say a colour until your next turn. Slip up and draw 1.'],
+hi:['अपनी अगली बारी तक रोबोट की तरह बोलिए।','अगला खिलाड़ी गाने की एक लाइन गाए या 2 पत्ते उठाए।','सब अपनी जगह बदलें। पत्ते वहीं रहेंगे!','सब एक-एक पत्ता अपनी बाईं ओर दें।','अगली बारी दूसरे हाथ से खेलिए।','अगले खिलाड़ी को हँसाइए। हँस पड़े, तो 1 पत्ता उठाए।','नाक छुओ! जो सबसे आखिर में छुए, वह 2 पत्ते उठाए।','आपकी अगली बारी तक कोई रंग का नाम न ले। जो बोले, 1 पत्ता उठाए।'],
+mr:['तुमच्या पुढच्या पाळीपर्यंत रोबोटसारखे बोला.','पुढच्या खेळाडूने गाण्याची एक ओळ गावी किंवा 2 पत्ते उचलावेत.','सगळ्यांनी जागा बदला. पत्ते तिथेच राहतील!','प्रत्येकाने एक पत्ता डावीकडे द्या.','पुढची पाळी दुसऱ्या हाताने खेळा.','पुढच्या खेळाडूला हसवा. हसला, तर त्याने 1 पत्ता उचलावा.','नाकाला हात लावा! शेवटी लावणारा 2 पत्ते उचलतो.','तुमच्या पुढच्या पाळीपर्यंत कोणी रंगाचे नाव घ्यायचे नाही. घेतले, तर 1 पत्ता.'],
+gu:['તમારા પછીના વારા સુધી રોબોટની જેમ બોલો.','પછીનો ખેલાડી ગીતની એક લીટી ગાય અથવા 2 પત્તાં ઉઠાવે.','બધા જગ્યા બદલો. પત્તાં ત્યાં જ રહેશે!','દરેક જણ એક પત્તું ડાબી બાજુ આપે.','પછીનો વારો બીજા હાથે રમો.','પછીના ખેલાડીને હસાવો. હસી પડે, તો 1 પત્તું ઉઠાવે.','નાકને અડો! છેલ્લે અડનાર 2 પત્તાં ઉઠાવે.','તમારા પછીના વારા સુધી કોઈએ રંગનું નામ નહીં બોલવાનું. બોલે તે 1 પત્તું ઉઠાવે.']};
+
+all('[data-t]').forEach(e=>T.en[e.dataset.t]??=e.textContent);
+let L='en'; const t=(k,p)=>(T[L][k]??T.en[k]??k).replaceAll('{p}',p?t(p):'');
+
+/* ---- Original card drawings ---- */
+const C={r:'#e5352b',y:'#ffc81f',g:'#18a058',b:'#1f6fe5',w:'#1b1726'}, names={S:'cS',R:'cR',D:'cD',W:'cW',F:'cF',H:'cH',P:'cP'};
+const shape=(s,f,x=0,y=0,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})" fill="${f}" stroke="${f}" stroke-width="5" stroke-linejoin="round">${{r:'<circle r="40"/>',y:'<path d="M0-46 18-18 46 0 18 18 0 46-18 18-46 0-18-18Z"/>',g:'<path d="M-42-34H42L0 40Z"/>',b:'<path d="M-36-36H36V36H-36Z"/>'}[s]}</g>`;
+const icon={S:'<path d="M-24 12Q0-34 22 6M24-12 23 8 5 4"/><circle cx="0" cy="16" r="4"/>',R:'<path d="M-22-9H20M9-20 20-9 9 2M22 13H-20M-9 2-20 13-9 24"/>',H:'<path d="M-24-14H-8L10 14H24M-24 14H-8L10-14H24M16-22 25-14 16-6M16 6 25 14 16 22"/>',P:'<path d="M-20 20-16 6 12-22 22-12-6 16ZM4-14 14-4"/>'};
+const name=c=>(c[0]=='w'?'':t('c'+c[0])+' ')+(names[c[1]]?t(names[c[1]]):c[1]);
+function card(c){
+  const [k,v]=c, ty=k=='g'?66:75;
+  let m;
+  if(k=='w'){
+    m=shape('r',C.r,30,48,.42)+shape('y',C.y,70,48,.42)+shape('g',C.g,30,102,.42)+shape('b',C.b,70,102,.42);
+    if(v!='W')m+=`<circle cx="50" cy="75" r="27" fill="#fff"/>`+(v=='F'?`<text x="50" y="86" font-size="32" fill="#1b1726">+4</text>`:`<g transform="translate(50 75) scale(.68)" fill="none" stroke="#1b1726" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">${icon[v]}</g>`);
+  }else m=shape(k,'#fff',50,75,.94)+(icon[v]?`<g transform="translate(50 ${ty}) scale(.78)" fill="none" stroke="#1b1726" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">${icon[v]}</g>`:`<text x="50" y="${ty+15}" font-size="${v=='D'?38:46}" fill="#1b1726">${v=='D'?'+2':v}</text>`)
+    +shape(k,'#fff',16,18,.17)+shape(k,'#fff',84,132,.17);
+  return `<svg class="cd" viewBox="0 0 100 150" role="img" aria-label="${name(c)}"><rect x="1" y="1" width="98" height="148" rx="13" fill="#fff"/><rect x="5" y="5" width="90" height="140" rx="10" fill="${C[k]}"/>${m}</svg>`;
+}
+
+/* The gang: each colour's shape with a face. Moods: happy, sad, sly, wow */
+const INK='#1b1726';
+function guy(s,m='happy'){
+  const y={r:-6,y:-4,g:-16,b:-8}[s], x=s=='y'?9:13, r=s=='y'?8:10, d=m=='sly'?4:0;
+  const mouth={happy:`M-10 ${y+15}Q0 ${y+27} 10 ${y+15}Z`,sad:`M-8 ${y+22}Q0 ${y+13} 8 ${y+22}`,sly:`M-6 ${y+19}Q5 ${y+22} 11 ${y+14}`,wow:`M-6 ${y+20}a6 7 0 1 0 12 0a6 7 0 1 0-12 0Z`}[m];
+  const up=m=='wow'||m=='happy'?-16:14, a={r:42,y:30,g:26,b:40}[s];
+  const lim=`M${-a} 4L${-a-14} ${4+up}M${a} 4L${a+14} ${4+up}M-12 34V56H-20M12 34V56H20`;
+  return `<svg class="guy" viewBox="-62 -52 124 114" aria-hidden="true"><path d="${lim}" fill="none" stroke="#1b1726" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="${lim}" fill="none" stroke="${C[s]}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>${shape(s,INK,0,0,1.07)}${shape(s,C[s],0,0,.98)}
+  <g class="eye">${[-x,x].map(e=>`<circle cx="${e}" cy="${y}" r="${r}" fill="#fff"/><circle cx="${e+d}" cy="${y+(m=='sad'?3:0)}" r="${r*.5}" fill="${INK}"/>`).join('')}</g>
+  <path d="${mouth}" fill="${m=='happy'||m=='wow'?INK:'none'}" stroke="${INK}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+}
+$('bgs').innerHTML=[['r',90,520,2.4],['y',560,70,2],['g',1120,90,2.6],['b',1080,560,2.2],['y',330,330,1.5],['g',470,600,1.4],['r',30,170,1.2]].map(([s,x,y,k])=>shape(s,'light-dark(#ffbe00,#5a4400)',x,y,k)).join('');
+
+/* ---- Mini game: you against Gola and Dabbu ---- */
+
+const rnd=a=>a[Math.floor(Math.random()*a.length)], cols=['r','y','g','b'], calm=matchMedia('(prefers-reduced-motion:reduce)');
+const mix=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const WHO=['you','nr','nb'], SHP=[null,'r','b'];                    // seats, clockwise
+let G,tm,pace=1500,sound=store.get('uno-snd')!='0',ac;
+const later=(f,k=1)=>{clearTimeout(tm);tm=setTimeout(f,pace*k)};
+function beep(...n){
+  if(!sound||!navigator.userActivation?.hasBeenActive)return;
+  try{ac??=new AudioContext();n.forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),q=ac.currentTime+i*.09;o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.09,q);g.gain.exponentialRampToValueAtTime(.001,q+.16);o.connect(g).connect(ac.destination);o.start(q);o.stop(q+.17)})}catch{}
+}
+function party(){
+  if(calm.matches)return;
+  for(let i=0;i<36;i++){const d=document.createElement('div'),s=rnd(cols);d.className='conf';d.style.left=Math.random()*100+'%';d.style.animationDelay=Math.random()*.7+'s';d.innerHTML=`<svg viewBox="-50 -50 100 100">${shape(s,C[s])}</svg>`;document.body.append(d);setTimeout(()=>d.remove(),3500)}
+}
+function newDeck(){
+  const d=[];
+  for(const c of cols){d.push(c+0);for(const v of [1,2,3,4,5,6,7,8,9,'S','R','D'])d.push(c+v,c+v)}
+  for(let i=0;i<4;i++)d.push('wW','wF');
+  d.push('wH');return mix(d);
+}
+function take(p,n){
+  for(;n--;){
+    if(!G.deck.length){const top=G.disc.pop();G.deck=mix(G.disc);G.disc=[top]}
+    if(G.deck.length)G.hands[p].push(G.deck.pop());
+  }
+  G.said[p]=false;
+}
+const seat=(n=1)=>(G.turn+G.dir*n+6)%3, tag=(k,p)=>p?[k,WHO[p]]:[k+'y'];
+const why=c=>c[0]=='w'?'okW':c[0]==G.col?'okC':c[1]==G.top[1]?(/\d/.test(c[1])?'okN':'okS'):null;
+const mood=(p,m,v)=>{if(p){G.mood[p]=m;G.say[p]=v}};
+const hush=()=>{G.mood=[];G.say=[]};
+
+function deal(){
+  clearTimeout(tm);
+  G={deck:newDeck(),disc:[],hands:[[],[],[]],said:[],mood:[],say:[],dir:1,turn:0,phase:'you',msg:[['start']]};
+  [0,1,2].forEach(p=>take(p,7));
+  do{G.top=G.deck.pop();G.disc.push(G.top)}while(!/\d/.test(G.top));   // a special first card is ignored
+  G.col=G.top[0];draw();
+}
+/* Player p plays card c. Every rule on the page happens here. */
+function play(p,c,colour){
+  const h=G.hands[p],old=G.col,y=why(c);
+  h.splice(h.indexOf(c),1);G.disc.push(c);G.top=c;G.col=colour||c[0];G.drawn=null;G.open=false;hush();
+  G.msg=[p?['played',WHO[p]]:[y]];if(colour)G.msg.push(['now'],['c'+colour]);
+  beep(520,700);
+  if(!h.length)return over(p);
+  const v=c[1],next=seat();let jump=1;
+  if(v=='S'){G.msg.push(tag('S',next));mood(next,'sad','vHit');mood(p,'sly');jump=2}
+  if(v=='R'){G.dir*=-1;G.msg.push(['R'])}
+  if(v=='D'){take(next,2);G.msg.push(tag('D',next));mood(next,'sad','vHit');mood(p,'sly','vEvil');jump=2}
+  if(v=='H'){
+    const all3=mix(G.hands.flat());G.hands=[[],[],[]];G.said=[];
+    for(let q=seat();all3.length;q=(q+1)%3)G.hands[q].push(all3.pop());
+    G.msg.push(['H']);
+  }
+  if(G.hands[p].length==1&&v!='H'){
+    if(p){if(Math.random()<.65){G.said[p]=true;mood(p,'wow','bUno');beep(660,880,1100)}else{G.open=p;mood(p,'sly','vShh')}}
+    else if(!G.said[0])G.msg.push(['last']);
+  }
+  if(v=='F'){
+    const guilty=h.some(k=>k[0]==old||k[0]=='w');
+    G.four={p,next,guilty};
+    if(!next){G.phase='ask';G.msg=[['ask',WHO[p]]];mood(p,'sly',G.say[p]||'vEvil');return draw(true)}
+    if(!p&&guilty)G.msg.push(['bluff']);
+    G.phase='wait';draw(true);
+    return later(()=>four(Math.random()<(p?.2:.4)),1.2);
+  }
+  G.phase='wait';draw(true);later(()=>go(jump),1.25);
+}
+/* Wild Draw Four: take 4, or challenge */
+function four(dare){
+  const {p,next,guilty}=G.four;hush();
+  if(dare&&guilty){take(p,4);G.msg=[p?['Fg',WHO[p]]:['Fgy',WHO[next]]];mood(p,'sad','vCaught');beep(300,220);G.phase='wait';draw();return later(()=>go(1),1.4)}
+  take(next,dare?6:4);
+  G.msg=[dare?(next?['F6',WHO[next]]:['F6y',WHO[p]]):tag('F',next)];
+  mood(next,'sad','vHit');mood(p,'happy','vEvil');beep(300,220);G.phase='wait';draw();later(()=>go(2),1.4);
+}
+/* Move to the next seat */
+function go(n){
+  const last=G.turn;
+  if(G.hands[0].length==1&&!G.said[0]&&last==0&&G.phase=='wait'){       // caught!
+    take(0,2);const q=seat()||1;hush();mood(q,'wow','bUno');G.msg=[['forgot',WHO[q]]];beep(300,220);draw();return later(()=>go(n),1.4);
+  }
+  G.turn=seat(n);
+  if(G.turn==0){hush2();G.phase='you';G.msg=[['yt']];draw();return}
+  hush2();G.phase='bot';G.msg=[['think',WHO[G.turn]]];draw();later(bot);
+}
+const hush2=()=>{const o=G.open;const s=o&&[G.mood[o],G.say[o]];hush();if(o)mood(o,...s)};
+function bot(){
+  G.open=false;                                                        // too late to catch now
+  const p=G.turn,h=G.hands[p],best=()=>rnd(cols.map(c=>[c,h.filter(k=>k[0]==c).length]).sort((a,b)=>b[1]-a[1]).filter((a,i,l)=>a[1]==l[0][1]))[0];
+  const ok=h.filter(why),plain=ok.filter(c=>c[0]!='w'),wild=ok.filter(c=>c!='wF'||!plain.length||Math.random()<.15);
+  let c=plain.length&&Math.random()<.92?rnd(plain):rnd(wild.length?wild:ok);
+  if(c)return play(p,c,c[0]=='w'?best():0);
+  take(p,1);c=h.at(-1);hush();G.msg=[['bd',WHO[p]]];beep(240);G.phase='wait';draw();
+  if(c&&why(c))later(()=>play(p,c,c[0]=='w'?best():0));else later(()=>go(1));
+}
+function over(p){
+  clearTimeout(tm);G.phase='over';G.msg=[p?['lose',WHO[p]]:['win']];
+  if(p)mood(p,'happy','vWin');else{mood(1,'sad');mood(2,'sad');party();beep(523,659,784,1046)}
+  draw(true);
+}
+const BACK=`<svg class="cd" viewBox="0 0 100 150" aria-hidden="true"><rect x="1" y="1" width="98" height="148" rx="13" fill="#fff"/><rect x="5" y="5" width="90" height="140" rx="10" fill="#1b1726"/><g>${shape('r',C.r,50,30,.3)+shape('y',C.y,50,60,.3)+shape('g',C.g,50,91,.3)+shape('b',C.b,50,121,.3)}</g></svg>`;
+function draw(drop){
+  const me=G.phase=='you'||G.phase=='drawn',h=G.hands[0];
+  $('foes').innerHTML=[1,2].map(p=>`<div class="foe${G.phase=='bot'&&G.turn==p?' on':''}">${guy(SHP[p],G.mood[p]||'happy')}<span>${t(WHO[p])}</span><div class="backs" role="img" aria-label="${G.hands[p].length} ${t('cards')}">${'<i></i>'.repeat(Math.min(6,G.hands[p].length))}<span style="margin-inline-start:16px">${G.hands[p].length}</span></div>${G.say[p]?`<em>${t(G.say[p])}</em>`:''}</div>`).join('');
+  $('deck').innerHTML=BACK;$('deck').disabled=G.phase!='you';$('deck').setAttribute('aria-label',t('bDraw'));
+  $('dir').className=G.dir>0?'':'rev';
+  $('pile').innerHTML=card(G.top);
+  if(G.top[0]=='w'&&G.col!='w')$('pile').firstChild.style.filter=`drop-shadow(0 0 7px ${C[G.col]}) drop-shadow(0 0 5px ${C[G.col]})`;
+  if(drop){$('pile').className='';void $('pile').offsetWidth;$('pile').className='in'}
+  $('msg').textContent=G.msg.map(m=>t(...m)).join(' ');
+  $('hand').className=me?'me':'';
+  $('hand').innerHTML=h.map((c,i)=>`<button data-i="${i}"${me?'':' disabled'}${G.phase=='drawn'&&i<h.length-1?' class="off"':''}>${card(c)}</button>`).join('');
+  $('pick').hidden=G.phase!='pick';
+  $('pick').innerHTML=cols.map(c=>`<button data-k="${c}" aria-label="${t('c'+c)}"><svg viewBox="-50 -50 100 100">${shape(c,C[c])}</svg></button>`).join('');
+  const b=(id,x,hot)=>`<button id="${id}"${hot?' class="hot"':''}>${x}</button>`;
+  $('acts').innerHTML=(G.phase!='over'&&!G.said[0]&&(h.length==1||h.length==2&&G.phase=='you'&&h.some(why))?b('aUno',t('bUno'),1):'')
+    +(G.open&&G.phase!='over'?b('aCatch',t('bCatch',WHO[G.open]),1):'')
+    +(G.phase=='ask'?b('aTake',t('bTake'))+b('aDare',t('bChal')):'')+(G.phase=='you'?b('aDraw',t('bDraw')):'')+(G.phase=='drawn'?b('aKeep',t('bKeep')):'')
+    +b('aDeal',t('bDeal'),G.phase=='over')+b('aSnd',t(sound?'son':'soff'));
+}
+$('hand').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(G.phase!='you'&&G.phase!='drawn')return;
+  const i=+b.dataset.i,c=G.hands[0][i];
+  if(G.phase=='drawn'&&i<G.hands[0].length-1)return;
+  if(!why(c)){G.msg=[['bad']];beep(200);draw();$('hand').children[i].classList.add('no');return}
+  if(c[0]=='w'&&G.hands[0].length>1){G.phase='pick';G.pend=c;G.msg=[['pickc']];return draw()}
+  play(0,c);
+};
+$('pick').onclick=e=>{const b=e.target.closest('button');if(b&&G.phase=='pick')play(0,G.pend,b.dataset.k)};
+function drawOne(){
+  if(G.phase!='you')return;
+  G.open=false;take(0,1);hush();beep(240);
+  if(why(G.hands[0].at(-1))){G.phase='drawn';G.msg=[['fit']];return draw()}
+  G.phase='wait';G.msg=[['no']];draw();later(()=>go(1),1.1);
+}
+$('deck').onclick=drawOne;
+$('acts').onclick=e=>{
+  const id=e.target.closest('button')?.id;
+  if(id=='aUno'){G.said[0]=true;G.msg=[['said']];beep(660,880,1100);draw()}
+  if(id=='aCatch'&&G.open){const p=G.open;take(p,2);G.open=false;mood(p,'sad','vCaught');G.msg=[['caught',WHO[p]]];beep(880,1100);draw()}
+  if(id=='aTake')four(false);
+  if(id=='aDare')four(true);
+  if(id=='aDraw')drawOne();
+  if(id=='aKeep'){G.phase='wait';go(1)}
+  if(id=='aDeal')deal();
+  if(id=='aSnd'){sound=!sound;store.set('uno-snd',sound?'1':'0');draw();beep(660)}
+};
+
+/* ---- Tara's shout and Tiku's rules ---- */
+let loud=0,si=0;
+$('yell').onclick=()=>{loud=loud%6+1;$('yell').firstChild.style.transform=`scale(${1+loud*.13}) rotate(${loud%2?-5:5}deg)`;beep(440+loud*90,660+loud*90);if(loud==6)party()};
+function silly(){$('silly').textContent=SILLY[L][si]}
+$('more').onclick=()=>{si=(si+1+Math.floor(Math.random()*7))%8;silly();beep(500,400,600)};
+
+/* ---- Score ---- */
+const ns=['n1','n2','n3'].map($), num=e=>Math.max(0,Math.floor(+e.value||0));
+const sum=()=>{$('total').textContent=num(ns[0])+20*num(ns[1])+50*num(ns[2])};
+ns.forEach(e=>{e.value=store.get('uno-'+e.id)||'';e.oninput=()=>{store.set('uno-'+e.id,e.value);sum()}});
+$('calc').onsubmit=e=>e.preventDefault();sum();
+
+/* ---- Switch language ---- */
+function setLang(l){
+  L=T[l]?l:'en';document.documentElement.lang=L;document.title=t('title');
+  all('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+  all('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==L));
+  all('[data-c]').forEach(e=>e.innerHTML=e.dataset.c.split(' ').map(card).join(''));
+  silly();draw();
+}
+all('[data-l]').forEach(b=>b.onclick=()=>{setLang(b.dataset.l);store.set('uno-lang',L)});
+all('[data-g]').forEach(e=>e.innerHTML=guy(...e.dataset.g.split(' ')));
+deal();setLang(store.get('uno-lang')||(navigator.language||'en').slice(0,2));
+}
+</script>
+</body>
+</html>
